@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "python": "3.13.18",
+  "machine": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "cpus": 2
+ },
+ "rows": [
+  {
+   "docs": 10,
+   "chunks": 118,
+   "ingest_s": 0.01,
+   "ingest_ms_per_doc": 0.7,
+   "index_build_s": 0.12,
+   "query_p50_ms": 2.1,
+   "query_p95_ms": 3.9,
+   "peak_rss_mb": 184.6,
+   "backend": "lsa"
+  },
+  {
+   "docs": 50,
+   "chunks": 565,
+   "ingest_s": 0.04,
+   "ingest_ms_per_doc": 0.7,
+   "index_build_s": 0.12,
+   "query_p50_ms": 2.5,
+   "query_p95_ms": 3.5,
+   "peak_rss_mb": 189.7,
+   "backend": "lsa"
+  },
+  {
+   "docs": 200,
+   "chunks": 2231,
+   "ingest_s": 0.11,
+   "ingest_ms_per_doc": 0.5,
+   "index_build_s": 0.29,
+   "query_p50_ms": 5.0,
+   "query_p95_ms": 7.2,
+   "peak_rss_mb": 205.8,
+   "backend": "lsa"
+  },
+  {
+   "docs": 500,
+   "chunks": 5625,
+   "ingest_s": 0.23,
+   "ingest_ms_per_doc": 0.5,
+   "index_build_s": 0.69,
+   "query_p50_ms": 11.6,
+   "query_p95_ms": 21.0,
+   "peak_rss_mb": 236.1,
+   "backend": "lsa"
+  },
+  {
+   "docs": 1000,
+   "chunks": 11398,
+   "ingest_s": 0.48,
+   "ingest_ms_per_doc": 0.5,
+   "index_build_s": 1.59,
+   "query_p50_ms": 23.4,
+   "query_p95_ms": 42.8,
+   "peak_rss_mb": 286.6,
+   "backend": "lsa"
+  }
+ ]
+}

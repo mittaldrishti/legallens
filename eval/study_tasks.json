@@ -1,0 +1,11 @@
+{
+ "design": "Within-subject: each participant does one task with LegalLens (condition 'tool') and one by reading the document themselves (condition 'manual'). Counterbalance both the order and which task goes with which condition across participants (e.g. alternate: P1 A-tool then B-manual, P2 B-tool then A-manual, P3 A-manual then B-tool ...). Stop the timer when the participant says they are done. The facilitator ticks the items the participant got right against the key below.",
+ "tasks": [
+  {"id": "A", "title": "NDA fact-finding", "doc": "Mutual_NDA_Northwind_Bluepeak.docx",
+   "prompt": "In the NDA, find: (1) how long the agreement lasts, (2) the notice needed to terminate, (3) how long confidentiality survives termination, (4) the deadline to return materials after a request, (5) the notice period for a compelled disclosure.",
+   "key": ["2 years", "30 days' written notice", "3 years after termination", "15 days", "5 business days"]},
+  {"id": "B", "title": "MSA fact-finding", "doc": "Master_Services_Agreement_v2_Draft.docx",
+   "prompt": "In the MSA draft, find: (1) the payment period for invoices, (2) the monthly fee, (3) the notice needed to stop auto-renewal, (4) the governing law, (5) the length of the initial term.",
+   "key": ["10 days", "USD 12,000", "90 days before the end of the term", "State of Delaware", "3 years"]}
+ ]
+}

@@ -1,0 +1,5 @@
+[
+  {"label": "ollama llama3.1 8b (local)", "name": "openai", "base_url": "http://localhost:11434/v1", "model": "llama3.1:8b", "api_key": "ollama"},
+  {"label": "openai gpt-4o-mini", "name": "openai", "base_url": "https://api.openai.com/v1", "model": "gpt-4o-mini", "api_key_env": "OPENAI_API_KEY"},
+  {"label": "anthropic claude", "name": "anthropic", "model": "claude-sonnet-4-5", "api_key_env": "ANTHROPIC_API_KEY"}
+]

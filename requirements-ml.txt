@@ -1,0 +1,8 @@
+# OPTIONAL deep-learning extras (~2 GB with PyTorch). Install only if you have disk space:
+#   pip install -r requirements-ml.txt
+-r requirements.txt
+sentence-transformers>=3.0     # neural search, cross-encoder reranker, NLI citation check
+transformers>=4.40             # LegalBERT fine-tuning
+datasets>=2.19
+accelerate>=0.30
+torch>=2.2

@@ -1,0 +1,5 @@
+# OPTIONAL small extras
+-r requirements.txt
+pymupdf>=1.24          # faster / better PDF text extraction
+pytesseract>=0.3.10    # OCR for scanned PDFs (also install the Tesseract program)
+pdf2image>=1.17

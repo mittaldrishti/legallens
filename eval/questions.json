@@ -1,0 +1,22 @@
+[
+ {"question": "How much notice is needed to end the NDA?", "doc": "Mutual_NDA_Northwind_Bluepeak.docx", "gold": "thirty (30) days' written notice"},
+ {"question": "How long do confidentiality duties continue after the NDA ends?", "doc": "Mutual_NDA_Northwind_Bluepeak.docx", "gold": "survive for three (3) years"},
+ {"question": "Where will disputes under the NDA be arbitrated?", "doc": "Mutual_NDA_Northwind_Bluepeak.docx", "gold": "arbitration in Bengaluru"},
+ {"question": "What information is not considered confidential?", "doc": "Mutual_NDA_Northwind_Bluepeak.docx", "gold": "independently developed"},
+ {"question": "How quickly must materials be returned or destroyed?", "doc": "Mutual_NDA_Northwind_Bluepeak.docx", "gold": "fifteen (15) days"},
+ {"question": "What is the monthly fee under the services agreement?", "doc": "Master_Services_Agreement_v1.pdf", "gold": "USD 12,000"},
+ {"question": "Is there a cap on liability in the services agreement v1?", "doc": "Master_Services_Agreement_v1.pdf", "gold": "shall not exceed the fees paid"},
+ {"question": "How can the services contract v1 be terminated for convenience?", "doc": "Master_Services_Agreement_v1.pdf", "gold": "sixty (60) days"},
+ {"question": "Does the services contract v1 renew automatically?", "doc": "Master_Services_Agreement_v1.pdf", "gold": "automatically renew"},
+ {"question": "How fast must a personal data breach be reported in v1?", "doc": "Master_Services_Agreement_v1.pdf", "gold": "forty-eight (48) hours"},
+ {"question": "Can the provider terminate the draft agreement without notice?", "doc": "Master_Services_Agreement_v2_Draft.docx", "gold": "without prior notice"},
+ {"question": "Who bears unlimited liability in the draft?", "doc": "Master_Services_Agreement_v2_Draft.docx", "gold": "liability is unlimited"},
+ {"question": "What late charge applies in the draft?", "doc": "Master_Services_Agreement_v2_Draft.docx", "gold": "3% per month"},
+ {"question": "Where is arbitration seated in the draft and what rights are waived?", "doc": "Master_Services_Agreement_v2_Draft.docx", "gold": "Wilmington"},
+ {"question": "What is the employee's notice period after probation?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "ninety (90) days"},
+ {"question": "How long does the non-compete last?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "two (2) years"},
+ {"question": "What is the annual salary?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "2,400,000"},
+ {"question": "Who owns inventions made outside working hours?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "outside working hours"},
+ {"question": "Which courts have jurisdiction over the employment contract?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "Pune"},
+ {"question": "How long is the probation period?", "doc": "Employment_Agreement_Meera_Nair.pdf", "gold": "six (6) months"}
+]

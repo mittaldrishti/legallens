@@ -1,0 +1,11 @@
+# LITE install (~150 MB): everything except the deep-learning extras. This is the default.
+starlette>=0.37
+uvicorn>=0.30
+python-multipart>=0.0.9
+python-docx>=1.1
+scikit-learn>=1.4
+scipy>=1.11
+numpy>=1.26
+pypdf>=4.0
+pdfplumber>=0.11
+python-dotenv>=1.0

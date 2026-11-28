@@ -1,0 +1,10 @@
+services:
+  legallens:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      LEGALRAG_AUTH: "1"            # multi-user mode with login
+      LEGALRAG_SECRET: "change-me"  # signs session cookies
+      # OPENAI_API_KEY: ""
+      # OPENAI_BASE_URL: "http://host.docker.internal:11434/v1"   # e.g. a local Ollama model
+    volumes: ["./data:/app/data"]
